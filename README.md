@@ -1,5 +1,5 @@
 ## Hi there, my name is Benjamin👋, 
-# I am a data scientist, climate scientist and researcher (B.Tech, Meteoteorology and Climate Science). 
+# I am a climate scientist with vast experience in data science and research. 
 
 - 🔭 I’m a self-driven data analyst with a strong background in weather and climate science. 
 - 🌱 I find interest in driving actionable insights for a sustainable future and business growth.
